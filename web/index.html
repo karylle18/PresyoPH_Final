@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PresyoPH - Food Price Assistant</title>
+  <link rel="stylesheet" href="/web/style.css">
+  <script src="/web/chat.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Presyo<span>PH</span></h1>
+        <p>Ask about food prices in Philippine markets, compare places, see price changes, and estimate a grocery basket. Supports SDG 2 (Zero Hunger) and SDG 1 (No Poverty).</p>
+      </div>
+      <button type="button" id="reset" disabled>New conversation</button>
+    </header>
+    <p class="notice">Prices come from recorded WFP/PSA data (January 2000 to October 2026). They are historical records, not live prices.</p>
+    <p id="status" role="status">Connecting…</p>
+    <section id="examples" aria-label="Example questions">
+      <button type="button" class="example">What is the latest recorded price of rice in Bukidnon?</button>
+      <button type="button" class="example">Compare rice prices in Bukidnon and Misamis Oriental</button>
+      <button type="button" class="example">How has the rice price changed in Davao City from 2020 to 2026?</button>
+      <button type="button" class="example">How much would 5 kg rice, 2 kg chicken and 1 kg tomatoes cost in Davao City?</button>
+      <button type="button" class="example">What is food affordability and why does it matter?</button>
+    </section>
+    <section id="messages" aria-label="Conversation" aria-live="polite"></section>
+    <form id="chat">
+      <label for="message">Your message</label>
+      <textarea id="message" rows="2" maxlength="1500" required></textarea>
+      <button id="send" disabled>Send</button>
+    </form>
+    <footer>Data: WFP Philippines Food Prices (HDX, CC BY-IGO; source: Philippine Statistics Authority). Estimates are not guaranteed shopping costs.</footer>
+  </main>
+</body>
+</html>

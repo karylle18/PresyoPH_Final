@@ -1,0 +1,9 @@
+fastapi==0.163.1
+uvicorn==0.54.0
+pydantic==2.14.3
+langgraph==1.2.22
+langchain-google-genai==4.5.0
+python-dotenv==1.2.4
+pandas>=2.2
+numpy>=1.26
+pypdf>=4.0
